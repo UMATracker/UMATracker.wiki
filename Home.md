@@ -7,3 +7,4 @@ https://umatracker.github.io/UMATracker-manual-en/
 https://umatracker.github.io/UMATracker-manual/
 
 ## FAQ
+https://github.com/UMATracker/UMATracker/wiki/FAQ
