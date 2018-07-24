@@ -25,6 +25,7 @@ cd ./vapoursynth
 
 git checkout R44
 export PKG_CONFIG_PATH=$CONDA_PREFIX/lib/pkgconfig
+./autogen.sh
 ./configure --prefix=$CONDA_PREFIX
 make
 make install
