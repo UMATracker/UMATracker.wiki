@@ -20,6 +20,8 @@ source activate uma-dev
 
 ### Install VapourSynth
 ```bash
+source activate uma-dev
+
 git clone https://github.com/vapoursynth/vapoursynth.git
 cd ./vapoursynth
 
@@ -30,7 +32,6 @@ export PKG_CONFIG_PATH=$CONDA_PREFIX/lib/pkgconfig
 make
 make install
 
-source activate uma-dev
 pip install VapourSynth==44
 ```
 
