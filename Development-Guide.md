@@ -1,6 +1,24 @@
 # Create environment
 ## For Windows
-TBA
+### Requirements
+- Chocolatey
+- Anaconda or Miniconda
+
+### Install deps.
+```bash
+choco install Wget 7zip.portable git
+```
+### Create conda env.
+```bash
+conda env create -f conda_env_win.yml
+conda activate uma-dev
+```
+
+### Install VapourSynth
+```bash
+wget https://github.com/vapoursynth/vapoursynth/releases/download/R44/VapourSynth64-Portable-R44.7z
+7z x -y -o%CONDA_PREFIX%\ VapourSynth64-Portable-R44.7z
+```
 
 ## For macOS
 ### Requirements
@@ -43,7 +61,7 @@ export PKG_CONFIG_PATH=$CONDA_PREFIX/lib/pkgconfig:/usr/local/opt/zimg/lib/pkgco
 make install && popd && pip install VapourSynth==44
 ```
 
-### Initialize Git-Submodules
+# Initialize Git-Submodules
 After cloning UMATracker repos., initialize Git-Submodules.
 ```bash
 git submodule init
