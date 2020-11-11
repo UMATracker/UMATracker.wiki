@@ -8,6 +8,9 @@ Record your video with a yardstick. You can measure the each side of a yardstick
 ### How to convert the frame No. to real world time?
 UMATracker-*Tracking* outputs [the information of video](https://umatracker.github.io/UMATracker-manual-en/_md/quick_ref.html#save-tracking-data) including its FPS. Just divide the frame No. by its FPS.
 
+### How to obtain statistics, e.g., distance of travels
+UMATracker is focusing on raw data collection and visualization and does not provide any data processing functions. Use R, Excel or anything you like!
+
 ### Run as a batch?
 We provide [the semi-batch mode](https://umatracker.github.io/UMATracker-manual-en/_md/quick_ref.html#execute-object-tracking), but full-batch mode is not and will not be supported.
 We strongly recommend that you check results by your eyes. 
